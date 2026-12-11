@@ -46,5 +46,5 @@ data & infra      postgresql · sqlalchemy · alembic · sqlite · docker · htt
 ---
 
 <p align="center">
-  <a href="mailto:passhkaq@gmail.com">email</a> · <a href="https://github.com/passhkaq">github</a>
+  <a href="https://t.me/GUNN200g">telegram</a> · <a href="mailto:passhkaq@gmail.com">email</a> · <a href="https://github.com/passhkaq">github</a>
 </p>
